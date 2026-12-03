@@ -1,0 +1,32 @@
+# Local templates, databases, and credentials
+*.json
+!/example_post.json
+*.db
+*.db-*
+*.sqlite*
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.log
+captures/
+exports/
+
+# Build
+build/
+dist/
+*.spec
+post_studio.ico
+*.exe
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Windows
+Thumbs.db
+desktop.ini
+~$*

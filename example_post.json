@@ -1,0 +1,36 @@
+{
+  "name": "Echo Demo",
+  "description": "Send a sample message to an echo service and inspect the returned request.",
+  "request": {
+    "url": "https://httpbin.org/post",
+    "method": "POST",
+    "timeout_ms": 15000,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Accept": "application/json"
+    },
+    "body": {
+      "message": "{{message}}",
+      "mode": "{{mode}}",
+      "details": {
+        "label": ""
+      }
+    }
+  },
+  "parameters": {
+    "type": "object",
+    "required": ["message", "mode"],
+    "properties": {
+      "message": {
+        "type": "string",
+        "description": "Sample text, for example Hello, PostStudio!"
+      },
+      "mode": {
+        "type": "string",
+        "enum": ["demo", "test"],
+        "default": "demo",
+        "description": "Choose a mode for this example."
+      }
+    }
+  }
+}
